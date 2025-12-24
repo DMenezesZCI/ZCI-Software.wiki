@@ -8,7 +8,7 @@ David M. Menezes (Software Engineer, ZCI)
 
 ## All recent developments are visible [here!](https://github.com/DMenezesZCI/ZCI-Software/wiki/Developments)
 
-## For Support Inquiries, please read more [here!]()
+## For Support Inquiries, please read more [here!](https://github.com/DMenezesZCI/ZCI-Software/wiki/Support-&-Ownership)
 
 Internal Owner:
 David M. Menezes
