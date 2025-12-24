@@ -4,5 +4,4 @@ This wiki documents the internal software tools and automation systems developed
 The primary focus is on TimeBridge, an internal payroll and timecard automation application that integrates Procore timecard data with Vista Viewpoint payroll workflows.
 
 Author:
-David M. Menezes
-Payroll Automation & Internal Tools Development
+David M. Menezes (Software Engineer)
