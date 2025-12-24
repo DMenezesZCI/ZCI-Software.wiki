@@ -1,9 +1,7 @@
 # Overview 
 
-Internal Owner:
-David M. Menezes
+This Wiki is under the full ownership of ZCI & maintained by its assigned employees.
 
-Company:
-Zlotnick Construction, Inc. (ZCI)
+For support, enhancements, or access requests, or any general inquiries, please contact dmenezes@zlotnickconstruction.com
 
-For support, enhancements, or access requests, contact internal IT or Payroll Automation.
+©2025 Zlotnick Construction, Inc. All Rights Reserved.
