@@ -13,3 +13,6 @@ The App's Core Capabilities Feature: Secure login system, Procore OAuth authenti
 ## Greg's Forecasting Tool
 
 Content TBA
+
+**©2025 Zlotnick Construction, Inc. All Rights Reserved.**
+
