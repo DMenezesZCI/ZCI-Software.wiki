@@ -6,4 +6,4 @@ The primary focus is on TimeBridge, an internal payroll and timecard automation 
 Author:
 David M. Menezes (Software Engineer, ZCI)
 
-All recent developments are visible here: 
+## All recent developments are visible here: 
