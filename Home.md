@@ -6,6 +6,8 @@ The primary focus is on TimeBridge, an internal payroll and timecard automation 
 Author:
 David M. Menezes (Software Engineer, ZCI)
 
+- All code and dev files are viewable [here!](https://github.com/DMenezesZCI/ZCI-Software)
+
 - All recent developments are visible [here!](https://github.com/DMenezesZCI/ZCI-Software/wiki/Developments)
 
 - For Support Inquiries, please read more [here!](https://github.com/DMenezesZCI/ZCI-Software/wiki/Support-&-Ownership)
