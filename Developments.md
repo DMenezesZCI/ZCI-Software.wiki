@@ -11,7 +11,7 @@ TimeBridge is a Python-based secure desktop application developed for ZCI to aut
 The App's Core Capabilities Feature: Secure login system, Procore OAuth authentication, Automated timecard CSV exports, Optional Excel workbook integration, & Payroll-ready formatting
 
 ### Functional Overview
-manual exports and ad-hoc formatting with a repeatable, auditable process. The application serves as an intermediary between Procore timecard data and payroll ingestion systems, ensuring consistency and reducing operational overhead.
+TimeBridge is designed to automate and standardize the payroll timecard workflow at ZCI, replacing manual exports and ad-hoc formatting with a repeatable, auditable process. The application serves as an intermediary between Procore timecard data and payroll ingestion systems, ensuring consistency and reducing operational overhead.
 
 From a user perspective, the workflow begins with secure authentication, followed by authorization against Procore via OAuth. Authorized users can then select project scopes, pay periods, and export configurations to generate payroll-ready outputs. TimeBridge enforces business rules and formatting constraints at export time, ensuring that downstream payroll systems receive data in a consistent and validated structure.
 
