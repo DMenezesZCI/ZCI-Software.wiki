@@ -28,5 +28,7 @@ Export logic is encapsulated to support multiple output formats, including stand
 
 Greg’s Forecasting Tool is an internal application originally developed to support project budget/cost forecasting and operational planning at ZCI. It provides structured inputs and calculations designed to assist leadership on the field for any project.
 
+This section documents the tool’s purpose, core functionality, and intended usage. Additional technical details, data sources, and assumptions should be recorded here to ensure transparency and continuity as the tool evolves.
+
 **©2025 Zlotnick Construction, Inc. All Rights Reserved.**
 
