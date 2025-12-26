@@ -1,3 +1,7 @@
+This section tracks recent updates, feature additions, fixes, and architectural changes across ZCI’s internal software systems. It provides visibility into active development efforts and serves as a lightweight changelog for stakeholders who need to understand what has changed and why.
+
+Links in this section should reference relevant development pages, pull requests, or documentation updates as systems evolve.
+
 # 2025
 
 ## TimeBridge
